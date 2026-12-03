@@ -3243,5 +3243,6 @@ KOUSAI (Shanghai) Bio Co., Ltd.|treatment of angioimmunoblastic T-cell lymphoma|
 KOUSAI (Shanghai) Bio Co., Ltd.|treatment of nasopharyngeal carcinoma|11/13/2026|autologous monocyte-derived DCs pulsed with EBV-associated antigen
 Korro Bio Inc. 60 First Street,|treatment of urea cycle disorders|11/20/2026|single stranded RNA editing oligonucleotide conjugated with GalNAc
 Multitude Therapeutics Co., Ltd. No. 159|treatment of anal cancer|11/12/2026|a humanized CD44v9-specific IgG1 antibody linked to the topoisomerase I inhibitor
+RareSight 1070 Fremont Street Menlo Park, California 94025 United States|treatment of X-linked retinoschisis (XLRS)|12/03/2026|dorzolamide
 Shanghai Bao Pharmaceuticals Co., Ltd. No. 28|treatment of Guillain-Barre syndrome|11/19/2026|ricefidase
 United Therapeutics Corporation|treatment of pulmonary arterial hypertension|11/09/2026|treprostinil and iloprost
