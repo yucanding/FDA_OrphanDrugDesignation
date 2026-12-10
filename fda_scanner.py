@@ -7,7 +7,7 @@ import time
 import os
 import html
 import tempfile
-from deep_translator import GoogleTranslator
+from deep_translator import GoogleTranslator, MyMemoryTranslator
 # ============================================================
 # 环境配置
 # ============================================================
@@ -44,6 +44,52 @@ def convert_date_to_chinese(date_str):
         return f"{dt.year}年{dt.month}月{dt.day}日"
     except Exception:
         return date_str
+# ============================================================
+# 翻译（多源轮番，全部失败才返回英文原文）
+# ============================================================
+def translate_text(text):
+    """英译中：Google -> MyMemory -> MyMemory 直连 API，全部失败返回原文"""
+    if not text:
+        return text
+    # 1. Google（deep_translator），限流时等 3 秒再试一次
+    for attempt in range(2):
+        try:
+            result = GoogleTranslator(source="en", target="zh-CN").translate(text)
+            if result and result.strip():
+                return result.strip()
+            break
+        except Exception as e:
+            print(f"翻译失败 [Google 第{attempt + 1}次]: {e}")
+            if attempt == 0:
+                time.sleep(3)
+    # 2. MyMemory（deep_translator）
+    try:
+        result = MyMemoryTranslator(source="en-US", target="zh-CN").translate(text)
+        if result and result.strip() and result.strip().upper() != text.strip().upper():
+            return result.strip()
+        print("翻译失败 [MyMemory]: 原样返回或为空，未翻译")
+    except Exception as e:
+        print(f"翻译失败 [MyMemory]: {e}")
+    # 3. MyMemory 直连 API
+    try:
+        resp = requests.get("https://api.mymemory.translated.net/get", params={"q": text, "langpair": "en|zh-CN"}, timeout=20)
+        resp.raise_for_status()
+        data = resp.json()
+        if data.get("responseStatus") != 200:
+            raise RuntimeError(f"MyMemory responseStatus={data.get('responseStatus')}")
+        result = (data.get("responseData") or {}).get("translatedText", "")
+        if not result or not result.strip():
+            raise RuntimeError("MyMemory 返回空翻译")
+        result = result.strip()
+        if result.upper() == text.strip().upper():
+            raise RuntimeError("MyMemory 原样返回，未翻译")
+        if "LIMIT EXCEEDED" in result.upper() or "NO QUERY" in result.upper():
+            raise RuntimeError(f"MyMemory 限流: {result}")
+        return result
+    except Exception as e:
+        print(f"翻译失败 [MyMemory 直连]: {e}")
+    print(f"翻译全部失败，保留英文原文: {text}")
+    return text
 # ============================================================
 # Telegram 推送
 # ============================================================
@@ -308,12 +354,21 @@ def fetch_fda_records():
             return ""
         # 去掉常见后缀说明
         raw = raw.replace( "The sponsor address listed is the last reported by the sponsor to OOPD.", "" ).strip()
-        # 简单启发式：取第一段看起来像公司名的部分（遇到数字开头的地址就截断）
-        # 更稳妥的做法：取到第一个明显的地址特征之前
+        # 先去掉 "Suite / Building / P.O. Box" 这类地址段，避免门牌号截断后
+        # 把 "Building" 这类词留在尾巴上（例：KOUSAI ... Building 1 -> ... Ltd.）
         for sep in [" P.O. Box", " PO Box", " Suite ", " Floor ", " Building "]:
             if sep in raw:
                 raw = raw.split(sep)[0].strip()
                 break
+        # 地址通常以门牌号开头（如 "1 North Waukegan Road"、"60 First Street"、
+        # "4942 Dawn Ave."），公司名里一般不会出现独立的纯数字词；
+        # 遇到 " 数字 " 就截断，避免地址污染后面的 Yahoo 搜索。
+        # 例：AbbVie Inc. 1 North Waukegan Road ... -> AbbVie Inc.
+        m = re.search(r"\s\d+\s", raw)
+        if m:
+            raw = raw[:m.start()].strip()
+        # 简单启发式：取第一段看起来像公司名的部分（遇到数字开头的地址就截断）
+        # 更稳妥的做法：取到第一个明显的地址特征之前
         # 如果还有很长的地址，按逗号截一段
         parts = raw.split(",")
         if len(parts) > 1 and any(c.isdigit() for c in parts[0]):
@@ -399,8 +454,6 @@ def run():
     print( f"已加载历史记录: {len(seen_data)} 条" )
     # 2. 获取 FDA 数据
     parsed_records = fetch_fda_records()
-    # 3. 初始化
-    translator = GoogleTranslator( source="en", target="zh-CN" )
     records_to_send = []
     # 确认成功处理的非上市公司记录
     processed_this_run = set()
@@ -439,14 +492,8 @@ def run():
             print( f"未找到符合条件的美股公司: " f"{applicant}" )
             processed_this_run.add( unique_key )
             continue
-        # 6. 翻译药物名称
-        try:
-            drug_cn = translator.translate( drug_en )
-            if not drug_cn:
-                drug_cn = drug_en
-        except Exception as e:
-            print( f"翻译失败 [{drug_en}]: {e}" )
-            drug_cn = drug_en
+        # 6. 翻译药物名称（多源轮番，全部失败才返回英文原文）
+        drug_cn = translate_text(drug_en)
         # 7. 生成 FDA 公告链接
         cfgridkey = rec.get( "CF Grid Key", "" ).strip()
         if cfgridkey:
