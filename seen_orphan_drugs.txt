@@ -3243,21 +3243,105 @@
 999724
 999824
 99996
+ARCK Biologics, INC.|treatment of systemic sclerosis (SSc)|08/17/2026|botulinum toxin type A (BTX-A)
 AbbVie Inc. 1 North Waukegan Road North Chicago, Illinois 60064 United States|treatment of amyloid light chain (AL) amyloidosis|12/08/2026|etentamig
 AbbVie Inc.|treatment of amyloid light chain (AL) amyloidosis|12/08/2026|etentamig
+AbbVie Inc.|treatment of multiple myeloma|10/23/2026|antibody drug conjugate comprised of an anti-CD38 human IgG1 mAb (PR 2013070) conjugated to a linker-drug and GRM payload (A 1767406)
 Advertent Biotherapeutics, Inc. 4942 Dawn Ave.|treatment of limb-girdle muscular dystrophy|12/08/2026|Fc Fusion ligand trap TGF-beta1/3 antagonist (TGFbetaRII-Fc)
 Advertent Biotherapeutics, Inc.|treatment of limb-girdle muscular dystrophy|12/08/2026|Fc Fusion ligand trap TGF-beta1/3 antagonist (TGFbetaRII-Fc)
+Ageronix SA|treatment of Guillain-Barre syndrome|11/01/2026|human alpha-1 antitrypsin
 Allogenetics GmbH Feodor-Lynen-Str. 5 Hannover 30625 Germany|prevention of allograft rejection following lung transplantation|12/04/2026|an HLA-downregulating lentiviral vector encoding shRNAs targeting beta2m and CIITA mRNAs
 Allogenetics GmbH Feodor-Lynen-Str.|prevention of allograft rejection following lung transplantation|12/04/2026|an HLA-downregulating lentiviral vector encoding shRNAs targeting beta2m and CIITA mRNAs
+Antriva Therapeutics Corporation|treatment of idiopathic hypersomnia|10/31/2026|flumazenil
+ArriVent BioPharma Inc.|treatment of pancreatic cancer|09/14/2026|antibody drug conjugate composed of recombinant humanized anti-CDH17 IgG1 monoclonal antibody conjugated to exatecan, a DNA topoisomerase 1 inhibitor
+AstraZeneca Pharmaceuticals LP|treatment of esophageal cancer|08/30/2026|sonesitatug vedotin
+AstraZeneca Pharmaceuticals LP|treatment of hepatocellular carcinoma|09/04/2026|autologous, GPC3-targeted, dominant-negative TGF-beta receptor II armored CAR T cell therapy
+BicycleTx Ltd Portway|treatment of pancreatic cancer|09/21/2026|nuzefatide pevedotin
+Biomed Valley Discoveries Inc.|treatment of malignant glioma|08/27/2026|reversible, adenosine triphosphate (ATP) competitive inhibitor of ERK1/2
+Bionevix Ltd New Burlington House|treatment of pulmonary arterial hypertension (WHO Group I pulmonary hypertension)|11/04/2026|a humanised monoclonal antibody-drug conjugate delivering an mTOR inhibitor payload
+Bryan Therapeutics|treatment of argininosuccinic aciduria|08/22/2026|sodium nitrite
 CDKL5 Genetic Research Initiative 38006 Stenhammer Dr. Fremont, California 94536 United States|treatment of cyclin-dependent kinase-like 5 (CDKL5) deficiency disorder|11/06/2026|adeno-associated virus serotype 9 encoding human cyclin-dependent kinase-like 5 (rAAV9-hCDKL5)
+CDKL5 Genetic Research Initiative|treatment of cyclin-dependent kinase-like 5 (CDKL5) deficiency disorder|11/06/2026|adeno-associated virus serotype 9 encoding human cyclin-dependent kinase-like 5 (rAAV9-hCDKL5)
 Cardiff Oncology 11055 Flintkote Avenue San Diego, California 92121 United States|treatment of small cell lung cancer|11/09/2026|onvansertib
+Cardiff Oncology Inc.|treatment of chronic myelomonocytic leukemia (CMML)|10/21/2026|onvansertib
+Cardiff Oncology|treatment of small cell lung cancer|11/09/2026|onvansertib
+Celliaz Ltd. Room 205, Jinri Hall,|treatment of retinitis pigmentosa|09/23/2026|AAV-mediated anti-PROX1 gene therapy (AAV2-anti-PROX1-scFvFc)
+Center for Discovery and Innovation in Parasitic Diseases, Skaggs School of Pharmacy and Pharmaceutical Sciences|treatment of primary amebic meningoencephalitis|09/15/2026|leucinostatin A
+CommBio Therapeutics Co., Ltd. Room 603|treatment of phenylalanine hydroxylase (PAH) deficiency|10/25/2026|phenylalanine-degrading genetically engineered bacteria
+Crinetics Pharmaceuticals, Inc.|treatment of endogenous Cushing’s syndrome|10/22/2026|atumelnant
+Darwin Origin (Hubei) Biopharmaceutical Co., Ltd. Room 04|treatment of amyotrophic lateral sclerosis|09/08/2026|stem cell-derived protein complex derived from the secretome of human mesenchymal stem cells
+Diopter Technologies|treatment of epidermolysis bullosa|09/17/2026|bioresorbable amniotic membrane
+Dynavax Technologies Corporation|prevention of plague (Yersinia pestis)|08/17/2026|rF1V Vaccine with CpG 1018
+Eli Lilly and Company Lilly Corporate Center Indianapolis, Indiana|treatment of pancreatic cancer|10/05/2026|olomorasib
+Eli Lilly and Company Lilly Corporate Center Indianapolis, Indiana|treatment of primary immune thrombocytopenia|08/22/2026|pirtobrutinib
+Eloxx Pharmaceuticals|treatment of autosomal dominant polycystic kidney disease|08/19/2026|eukaryotic ribosome-selective glycoside
+Entrada Therapeutics, Inc. One Design Center Place|treatment of Duchenne muscular dystrophy|10/24/2026|RNA editing antisense oligonucleotide against exon 45 of the human DMD pre-mRNA transcript covalently modified with a polyethylene glycol-peptide conjugate
+Ever Supreme Bio Technology Co., Ltd. 4F.|treatment of malignant glioma|09/21/2026|Allogeneic gamma delta T cells modified by messenger RNA encoding a VHH based CAR targeting HLA G and a secretable BiTE targeting PDL1
+GeneTrek Therapeutics (Shanghai) Co., Ltd. No.|treatment of Rett syndrome|09/06/2026|recombinant serotype 9 adeno-associated virus encoding a full-length human methyl cytosine binding protein 2 (MECP2)
+Guangzhou Magpie Pharmaceuticals Co., Ltd. No.80 Lanyue Road Room 301|treatment of pulmonary arterial hypertension (PAH)|10/24/2026|(3-amino-5-ethyladamantan-1-yl) methyl nitrate hydrochloride
+H. Lundbeck A/S c/o Lundbeck Pharmaceuticals LLC; Six Parkway North;|treatment of endogenous Cushing’s syndrome|09/10/2026|anti-adrenocorticotropic hormone monoclonal antibody
+HUTCHMED Limited|treatment of primary immune thrombocytopenia|10/24/2026|sovleplenib acetate
+HUTCHMED Limited|treatment of warm autoimmune hemolytic anemia (wAIHA)|10/31/2026|sovleplenib acetate
+Ionis Pharmaceuticals|treatment of Dravet syndrome|10/22/2026|15-base residue modified antisense oligonucleotide (ASO) selectively targeting the SCN1A gene
+Janssen Research & Development, LLC Welsh and McKean Roads|treatment of idiopathic inflammatory myopathies|10/31/2026|nipocalimab
+Janssen Research & Development, LLC|treatment of essential thrombocythemia|11/02/2026|humanized IgG1 bispecific antibody binding to CD3 and mutant calreticulin protein (CALRmut)
 KOUSAI (Shanghai) Bio Co., Ltd.|treatment of angioimmunoblastic T-cell lymphoma|12/03/2026|autologous monocyte-derived dendritic cells pulsed with EBV-associated antigen
 KOUSAI (Shanghai) Bio Co., Ltd.|treatment of nasopharyngeal carcinoma|11/13/2026|autologous monocyte-derived DCs pulsed with EBV-associated antigen
+Kalevala Therapeutics 1111B S Governors Ave STE|treatment of Sturge-Weber syndrome|09/10/2026|sirolimus
 Kalevala Therapeutics, Inc. 1111B S Governors Ave Dover|treatment of histiocytic neoplasms|12/10/2026|cytarabine ocfosfate
+Kalevala Therapeutics, Inc. 1111B S Governors Ave STE|prevention of congenital toxoplasmosis|09/30/2026|spiramycin
+Kalevala Therapeutics, Inc. 1111B S Governors Ave STE|treatment of mannose phosphate isomerase - congenital disorder of glycosylation (MPI-CDG)|10/22/2026|D-mannose
+Kalevala Therapeutics, Inc. 1111B S Governors Ave STE|treatment of mitochondrial encephalomyopathy, lactic acidosis, and stroke-like episodes (MELAS)|08/27/2026|taurine
+Kalevala Therapeutics, Inc. 1111B S Governors Ave STE|treatment of subacute sclerosing panencephalitis|09/25/2026|inosine pranobex
+Kalevala Therapeutics, Inc. 1111B S Governors Ave STE|treatment of tetrahydrobiopterin (BH4) deficiency|09/22/2026|5-hydroxytryptophan
+Kedrion S.p.A Loc. Ai Conti|treatment of stiff person syndrome|08/25/2026|immune globulin intravenous (human)
 Korro Bio Inc. 60 First Street,|treatment of urea cycle disorders|11/20/2026|single stranded RNA editing oligonucleotide conjugated with GalNAc
+Korro Bio Inc.|treatment of urea cycle disorders|11/20/2026|single stranded RNA editing oligonucleotide conjugated with GalNAc
+LILA Holding AG Geissbuehlweg 2, Kusnacht, ZH|treatment of Gaucher disease|08/24/2026|ambroxol
+Luofang Biotechnology (Shenzhen) Co., Ltd No.1001 Xueyuan Road|treatment of calciphylaxis|09/15/2026|synthetic, linear terpolymeric macromolecule functionalized with carboxyl, phosphonic acid, and morpholine groups
+Mapp Biopharmaceutical, Inc.|treatment of Nipah virus disease|08/18/2026|an immunoglobulin subclass 1 (IgG1) human monoclonal antibody that targets the Nipah virus fusion protein
+Mass General Brigham|treatment of fibrodysplasia ossificans progressiva|10/22/2026|saracatinib
+Medilabo RFP, Inc. Sanjo CHOJU|treatment of progressive supranuclear palsy|09/21/2026|rifampin
+Merck, Sharp & Dohme LLC|treatment of malaria|10/20/2026|dual plasmepsin inhibitor against plasmepsin IX and plasmepsin X
+Mirkine Pharma, Incorporated|treatment of pancreatic cancer|08/27/2026|flavopereirine-derived beta-carboline alkaloid DNA intercalator
+Mirum Pharmaceuticals, Inc.|treatment of active hepatitis delta virus infection|10/21/2026|brelovitug
 Multitude Therapeutics Co., Ltd. No. 159|treatment of anal cancer|11/12/2026|a humanized CD44v9-specific IgG1 antibody linked to the topoisomerase I inhibitor
+Nationwide Children’s Hospital|treatment of SLC6A1-related disease|08/21/2026|non-replicating recombinant adeno-associated virus serotype 9 containing the solute carrier family 6 member 1 transgene (SLC6A1)
+Neuren Pharmaceuticals Limited|treatment of neonatal hypoxic ischemic encephalopathy (HIE)|11/01/2026|Cyclo[-L-Glycyl-L-2-Allylproline]
+Noema Pharma AG Barfusserplatz|treatment of trigeminal neuralgia|11/03/2026|basimglurant
+Novartis Pharmaceutical Corporation One Health Plaza East Hanover, New Jersey 07936-1080 United States|treatment of idiopathic inflammatory myopathies|10/19/2026|rapcabtagene autoleucel
+Novartis Pharmaceuticals Corporation One Health Plaza, 315/5150A East Hanover|treatment of atypical hemolytic uremic syndrome|08/18/2026|iptacopan
+Octant, Inc.|treatment of rhodopsin-associated autosomal dominant retinitis pigmentosa (RHO-adRP)|10/26/2026|small molecule corrector of rhodopsin
+Ouro Medicines Ltd.|treatment of pemphigus|08/20/2026|bispecific humanized IgG4 BCMA-directed CD3 T cell engager antibody
+Oxcia AB Norrbacken 70C Stockholm, Sodermanland SE-113|treatment of idiopathic pulmonary fibrosis|09/11/2026|8-oxoguanine DNA glycosylase 1 inhibitor
+Pharmazz, Inc.|treatment of neonatal hypoxic-ischemic encephalopathy|08/23/2026|sovateltide
 Prime Medicine, Inc. 60 First Street Cambridge|treatment of Wilson Disease|12/08/2026|prime editing (PE) based product comprised of three RNAs (mRNA encoding PE protein, pegRNA, and ngRNA) targeting an ATP7B gene mutation
 Prime Medicine, Inc.|treatment of Wilson Disease|12/08/2026|prime editing (PE) based product comprised of three RNAs (mRNA encoding PE protein, pegRNA, and ngRNA) targeting an ATP7B gene mutation
 RareSight 1070 Fremont Street Menlo Park, California 94025 United States|treatment of X-linked retinoschisis (XLRS)|12/03/2026|dorzolamide
+RareSight|treatment of X-linked retinoschisis (XLRS)|12/03/2026|dorzolamide
+RayzeBio, Inc.|treatment of gastroenteropancreatic neuroendocrine tumors|08/26/2026|225Ac-Dotatate
+Renew Pharmaceuticals Limited DA Business & Technology Park Garrycastle, Dublin Rd. Athlone|as a diagnostic for the management of hepatocellular carcinoma (HCC)|09/30/2026|indocyanine green
+Revolution Medicines, Inc.|treatment of pancreatic cancer|09/15/2026|zoldonrasib
+SK Life Science, Inc.|treatment of pancreatic cancer|10/05/2026|225Ac chelated with SKL35500 (consists of a ligand, a neurotensin receptor 1 (NTSR1) targeting compound, a chelator, dodecane tetraacetic acid (DOTA), and linker, aminopropyl methyl aminopropanol)
+SOTIO Biotech a.s. ?eskomoravská 2532/19b Prague 9, Prague|treatment of soft-tissue sarcoma|09/06/2026|LRRC15-directed monoclonal antibody conjugated to a linker-payload, monomethyl auristatin E
 Shanghai Bao Pharmaceuticals Co., Ltd. No. 28|treatment of Guillain-Barre syndrome|11/19/2026|ricefidase
+Shanghai Simcere Zaiming Biotechnology Co., Ltd. Room 105|treatment of multiple myeloma|10/22/2026|IgG4-based anti-BCMA/GPRC5D x CD3 trispecific T cell engager
+Signature Biologics|treatment of Duchenne muscular dystrophy|09/22/2026|human umbilical cord derived mesenchymal stem cells
+SillaJen Inc. 3rd Floor, 106, Cheonggyecheon-ro, Jung-gu Seoul, Seoul|treatment of acute myeloid leukemia|08/24/2026|small-molecule mitotic checkpoint inhibitor (MCI) with dual inhibition of threonine tyrosine kinase (TTK/MPS1) and polo-like kinase 1 (PLK1)
+Skyhawk Therapeutics, Inc.|treatment of Huntington's disease|10/22/2026|6-(6-(((1R,2R,3S,5S)-2-Fluoro-9-azabicyclo[3.3.1]nonan-3-yl)(methyl)amino)pyridazin-3-yl)-2-methylbenzo[d]oxazol-5-ol
+T-E Meds, Inc. C423|treatment of gastric cancer|10/06/2026|trastuzumab-MMAF/exatecan dual-payload antibody-drug conjugate
+Telomere Theraperutics SL Calle Faraday|treatment of idiopathic pulmonary fibrosis|08/31/2026|adeno-associated virus vector serotype 6.2 containing human TERT gene
+UTR Therapeutics Inc.|treatment of soft tissue sarcoma, including rhabdomyosarcoma|09/22/2026|synthetic mRNA designed to destabilize 3¿UTR (untranslated region) of the MYCN gene
+Ultragenyx Pharmaceutical Inc.|treatment of GNE myopathy|09/14/2026|sialic acid-C16 prodrug
+Umoja Biopharma, Inc.|treatment of multiple myeloma|10/22/2026|an in-situ, off-the-shelf CAR-T therapy targeting BCMA and GPRC5D
 United Therapeutics Corporation|treatment of pulmonary arterial hypertension|11/09/2026|treprostinil and iloprost
+Verve Therapeutics, a Wholly Owned Subs of Eli Lilly and Co|treatment of homozygous familial hypercholesterolemia|09/11/2026|messenger RNA encoding for adenine base editor protein and guide RNA targeting the angiopoietin like 3 (ANGPTL3) gene
+Vitalis Scientia LLC|treatment of glycogen storage disease type 1b (GSD1b)|11/02/2026|empagliflozin
+VitsGen Therapeutics Inc.|treatment of soft tissue sarcoma|10/22/2026|177Lu-FAP-VG11 radionuclide drug conjugate
+Vivacta Biotechnology (Shanghai) Co., Ltd. No. 778|treatment of autoimmune hemolytic anemia|10/14/2026|antibody-conjugate, consisting of a N1-methylpseudoruine-modified mRNA encoding the anti-CD19 CAR and a targeting ligand, a single domain antibody fragment conjugated to the LNP surface
+Wealth Venture US Inc|treatment of gastric cancer|09/11/2026|anti-CDH17 monoclonal antibody-DNA topoisomerase I inhibitor conjugate
+Wealth Venture US Inc|treatment of pancreatic cancer|09/11/2026|anti-CDH17 monoclonal antibody-DNA topoisomerase I inhibitor conjugate
+X4 Pharmaceuticals, Inc.|treatment of congenital neutropenia|08/26/2026|mavorixafor
+Zhongshan LaiBo RuiChen BioMedicine Co., Ltd.(RabPharma) Suites 508-512?Building 2|treatment of osteogenesis imperfecta|09/21/2026|4-(2-Methylanilidocarbamoyl)-phenylacetyl-L-Citrullyl-L-Glutamyl-L-Seryl-L-Valyl-2-[2-(2-aminoethoxy)ethoxy]acetyl-N6-[N-(19-carboxy-1-oxononadecyl)-L-gamma-glutamyl]-L-Lysyl amide
+pharmaand GmbH Taborstrasse|treatment of T-cell lymphoma|09/08/2026|peginterferon alfa-2a
+vTv Therapeutics LLC|treatment of sickle cell disease|10/06/2026|small-molecule activator of nuclear factor erythroid 2-related factor 2 (NRF2)
