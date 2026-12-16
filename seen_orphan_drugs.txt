@@ -3278,6 +3278,7 @@ Eli Lilly and Company Lilly Corporate Center Indianapolis, Indiana|treatment of 
 Eloxx Pharmaceuticals|treatment of autosomal dominant polycystic kidney disease|08/19/2026|eukaryotic ribosome-selective glycoside
 Entrada Therapeutics, Inc. One Design Center Place|treatment of Duchenne muscular dystrophy|10/24/2026|RNA editing antisense oligonucleotide against exon 45 of the human DMD pre-mRNA transcript covalently modified with a polyethylene glycol-peptide conjugate
 Ever Supreme Bio Technology Co., Ltd. 4F.|treatment of malignant glioma|09/21/2026|Allogeneic gamma delta T cells modified by messenger RNA encoding a VHH based CAR targeting HLA G and a secretable BiTE targeting PDL1
+Experimental Drug Development Centre|treatment of gastric cancer (GC), including gastroesophageal junction (GEJ) cancer|12/15/2026|antibody-drug conjugate consisting of a humanised lgG 1 monoclonal antibody targeting CEACAM5/6, linked to the cytotoxic payload MMAE
 GeneTrek Therapeutics (Shanghai) Co., Ltd. No.|treatment of Rett syndrome|09/06/2026|recombinant serotype 9 adeno-associated virus encoding a full-length human methyl cytosine binding protein 2 (MECP2)
 Guangzhou Magpie Pharmaceuticals Co., Ltd. No.80 Lanyue Road Room 301|treatment of pulmonary arterial hypertension (PAH)|10/24/2026|(3-amino-5-ethyladamantan-1-yl) methyl nitrate hydrochloride
 H. Lundbeck A/S c/o Lundbeck Pharmaceuticals LLC; Six Parkway North;|treatment of endogenous Cushing’s syndrome|09/10/2026|anti-adrenocorticotropic hormone monoclonal antibody
